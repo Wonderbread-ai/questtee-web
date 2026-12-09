@@ -217,8 +217,9 @@
     font-size:5cqh;
     color:var(--signal);
     text-decoration:line-through;
+    text-decoration-thickness:0.09em;
     white-space:nowrap;
-    font-weight:400;
+    font-weight:600;   /* Thenoeline has one weight; 600 gives the same synthetic bold as the description */
   }
 
   .row-now{
@@ -1115,7 +1116,7 @@ async function buildTicketCanvas(exportScale){
     ctx.fillText(txt, x, baseline);
     if (opts.strike) {
       ctx.strokeStyle = cs.color;
-      ctx.lineWidth = Math.max(1, parseFloat(cs.fontSize) * S * 0.06);
+      ctx.lineWidth = Math.max(1, parseFloat(cs.fontSize) * S * 0.08);
       const midY = baseline - m.actualBoundingBoxAscent / 2.6;
       ctx.beginPath();
       ctx.moveTo(x - m.actualBoundingBoxLeft, midY);
