@@ -43,6 +43,14 @@
     {
       "source": "/daysheet/(.*)",
       "destination": "https://cosmos-mac-mini.tail8a72d3.ts.net/daysheet/$1"
+    },
+    {
+      "source": "/homedashboard",
+      "destination": "https://cosmos-mac-mini.tail8a72d3.ts.net/homedashboard"
+    },
+    {
+      "source": "/homedashboard/(.*)",
+      "destination": "https://cosmos-mac-mini.tail8a72d3.ts.net/homedashboard/$1"
     }
   ]
 }
